@@ -1,6 +1,6 @@
 # Nhật ký hỗ trợ AI
 
-Công cụ: Claude Code (Claude Opus 5.5 và Sonnet 5.5), ngày 15/12/2026. Tôi giao AI đọc đề và soạn bản nháp cả 6 trạm cùng file Excel. Các dòng "Từ chối" bên dưới là phương án AI tự đặt ra rồi tự loại khi soạn, không phải gợi ý của người khác. Việc tôi tự làm thật: nhờ 2 người đọc thử ONE-PAGER (bạn cùng lớp và người ngoài ngành), gửi lại lời họ để sửa, và yêu cầu AI rà soát lại cả bài trước khi nộp. Tôi chưa tự bấm máy lại từng phép tính; các con số đã được AI đối chiếu bằng Python và bằng `scripts/tom_tat.py`.
+Công cụ: Claude Code (Claude Opus 5.5 và Sonnet 5.5), ngày 15/12/2026. Tôi giao AI đọc đề và soạn bản nháp cả 6 trạm cùng file Excel. Các dòng "Từ chối" bên dưới là phương án AI tự đặt ra rồi tự loại khi soạn, không phải gợi ý của người khác. Việc tôi tự làm thật: nhờ 2 người đọc thử ONE-PAGER (bạn cùng lớp và người ngoài ngành), gửi lại lời họ để sửa, và yêu cầu AI rà soát lại cả bài trước khi nộp. Sau khi AI soạn xong, tôi tự bấm máy lại các phép tính và thấy khớp với file Excel; AI cũng đối chiếu riêng bằng Python và `scripts/tom_tat.py`.
 
 | Prompt | AI nói | Quyết định | Vì sao |
 |---|---|---|---|
@@ -14,3 +14,4 @@ Công cụ: Claude Code (Claude Opus 5.5 và Sonnet 5.5), ngày 15/12/2026. Tôi
 | Kiểm số bằng công thức | Ba tab có công thức ở mọi ô xanh dương, mọi ô tự kiểm báo Đạt | Chấp nhận | Excel tính lại khi lưu; AI tính tay lại bằng Python các số phụ (biến thể B, hoàn vốn, biên khi containment 60% và 50%), khớp file |
 | Ghi file Excel bằng script | Lần ghi đầu làm vỡ dấu tiếng Việt trong ô chữ | Từ chối | Bản lỗi bị bỏ; ghi lại với đúng mã hoá, kiểm lại bằng `scripts/tom_tat.py` |
 | Sửa ONE-PAGER sau test người lạ | Người dùng gửi tóm tắt lời 2 người đọc thử; AI sửa ONE-PAGER theo từng câu hỏi lại và cắt chữ cho dưới 450 | Một phần | Giữ mọi sửa đổi trả lời câu hỏi lại; bỏ bớt chi tiết không ai hỏi (log 90 ngày, 324 triệu học phí ước tính) để vừa một trang. Bản trước khi sửa dài 449 chữ, bản sau khi thêm giải nghĩa lên 550 chữ nên phải cắt |
+| Người dùng tự kiểm phép tính | Các con số trong file Excel và ONE-PAGER (chi phí mỗi job, giá sàn, biên lãi gộp, ngưỡng sống còn) | Chấp nhận | Tôi bấm máy lại và thấy khớp với file, nên giữ nguyên số; chưa phải sửa con số nào |

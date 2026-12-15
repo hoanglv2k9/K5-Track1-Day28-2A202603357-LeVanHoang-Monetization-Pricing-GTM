@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Lê Văn Hoàng
+- Mã học viên: 2A202603357
+- Lớp: K5-Track1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Excel, file ở ngay-28/3-cost-price.xlsx)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả từ túi nhân sự, 5.800đ cho mỗi hội thoại tư vấn trợ lý trả lời xong mà không chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có: chi phí 1.821đ mỗi hội thoại, biên lãi gộp 68,6%, và vẫn đạt 60% chừng nào containment còn trên 54,9% (eval hiện 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Bán trực tiếp (sales-led) vì ngân sách CAC 100,3 triệu gấp 4 lần chi phí chốt một trung tâm; họ tin vì trợ lý chỉ trả lời từ bảng của trung tâm, câu ngoài bảng thì chuyển người.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,17 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Người 1 là bạn cùng lớp K5; người 2 là người ngoài ngành, từng làm tư vấn tuyển sinh
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Người 1 có (hỏi lại 3 câu). Người 2 không: hỏi lại 5 câu, hiểu sai cả 3 ý (tưởng trả phí theo tháng, nhầm khoản trung tâm tiết kiệm với lãi của bên bán, nhầm nơi trợ lý chạy với nơi tìm khách). ONE-PAGER đã sửa theo các câu dưới.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Người 1: "Tỷ lệ containment này đo thật hay ước lượng?" | Ghi rõ 70% lấy từ số đề bài, chưa đo trên trung tâm thật |
+| Người 1: "Khách hỏi một câu rồi im thì có tính là một job không?" | Thêm vào định nghĩa: hỏi một câu, được trả lời rồi im 24 giờ cũng tính |
+| Người 1: "Bot báo sai học phí thì ai chịu?" | Ghi trung tâm tắt ngay, bên bán sửa trong 24 giờ và gửi đính chính; văn bản phân chia trách nhiệm đưa vào mục còn thiếu, hạn 31/12/2026 |
+| Người 1 (vấp, không hỏi): chưa thấy công người xử lý ca bot không trả lời được | Ghi 30% ca chuyển người do nhân viên trung tâm xử lý và không tính tiền |
+| Người 2: "Job là gì, là một tin nhắn hay một khách?" | Viết rõ "một job = một cuộc hội thoại trợ lý trả lời xong, không chuyển người" |
+| Người 2: "Containment nghĩa là sao?" | Giải nghĩa ngay cạnh: tỷ lệ trợ lý tự trả lời xong |
+| Người 2: "Một tháng trung tâm trả khoảng bao nhiêu?" | Thêm "khoảng 12,18 triệu một tháng" cạnh giá 5.800đ; giải nghĩa "Trần" là giá cao nhất khách chịu (cả hai người đều vấp chữ này) |
+| Người 2: "Phụ huynh muốn gặp người thật thì sao?" | Phạm vi ghi rõ ca muốn gặp người thật được chuyển cho nhân viên trung tâm |
+| Người 2: "Trung tâm đã có nhân viên trực tối thì mua làm gì?" | Giữ so sánh hoá đơn 12,18 triệu với lương ca tối 18 triệu; thêm lãi gộp 8,36 triệu mỗi trung tâm để tách khoản khách tiết kiệm khỏi lãi bên bán; kênh ghi rõ bán bằng cách gặp giám đốc, khác với nơi trợ lý chạy |
